@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Top Action Games | FPS Shooter &amp; Action Game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="home">
+<svg hidden xmlns="http://www.w3.org/2000/svg">
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+<symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+</svg>
+<header><div class="wrap row">
+<a class="brand" href="#home"><svg viewBox="0 0 54 44" fill="currentColor"><path d="M7 2H54L48 12H31L15 42H3L19 12H1ZM35 17H46L52 42H40L39 36H29L34 27H38Z"/></svg>TOP ACTION <span>GAMES</span></a>
+<nav><a href="#home" class="active" data-t="Home|首页"></a><a href="#games" data-t="Games|游戏"></a><button class="help" data-t="Support|支持"></button></nav>
+<button id="lang"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg><span></span></button>
+</div></header>
+<main>
+<section id="hero" aria-label="Featured games">
+<img id="art" src="assets/0.webp" alt="">
+<div class="wrap heroInner">
+<div id="copy" aria-live="polite"></div>
+<div class="row controls"><div id="steps"></div>
+<div class="row arrows"><button id="prev" aria-label="Previous game"><svg><use href="#arrow"/></svg></button><button id="next" aria-label="Next game"><svg><use href="#arrow"/></svg></button></div></div>
+</div></section>
+<section id="games" class="wrap">
+<div class="row heading"><h2 data-t="Our Games|全部游戏"></h2><div id="filters"></div></div>
+<div id="grid"></div>
+</section>
+</main>
+<footer><div class="wrap row"><span>© 2026 Top Action Games</span><div class="links">
+<a href="privacy.html" data-t="Privacy Policy|隐私政策"></a>
+<a href="delete-data.html" data-t="Account &amp; Data Deletion|账号与数据删除"></a>
+<button class="help" data-t="Player support|玩家支持"></button></div></div></footer>
+<dialog><button id="close" aria-label="Close">×</button><h2 data-t="Player support|玩家支持"></h2><p data-t="Select your game to email its support team.|选择游戏，通过邮件联系对应的支持团队。"></p><div id="contacts"></div></dialog>
+<script src="common.js"></script>
+<script src="app.js"></script>
+</body></html>
